@@ -1,130 +1,54 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - Home ＆陪</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Roboto+Slab:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start here | Home &amp; Pei Parenting</title>
+<meta name="description" content="Book a free 20-minute call.">
+<meta property="og:title" content="Start here | Home &amp; Pei Parenting">
+<meta property="og:description" content="Book a free 20-minute call.">
+<link rel="alternate" hreflang="zh-Hant-TW" href="zh/contact.html">
+<link rel="icon" href="images/logo-256.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Huninn&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>
+/* Google Analytics: only on the real site, so local previews are not counted */
+if (/(^|\.)homewithpei\.com$/.test(location.hostname)) {
+  var s = document.createElement('script'); s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-VE0SLHW97Z';
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag('js', new Date());
+  gtag('config', 'G-VE0SLHW97Z', { allow_google_signals: false, allow_ad_personalization_signals: false });
+}
+</script>
 </head>
-<body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <a href="index.html" class="logo">
-            <img src="images/logo.jpg" alt="Home & Pei Parenting" class="logo-img">
-            <div class="logo-text">
-                <span class="logo-title">Home & Pei</span>
-                <span class="logo-subtitle">Parenting</span>
-            </div>
-        </a>
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="podcast.html">Podcast</a></li>
-            <li><a href="faq.html">FAQs</a></li>
-            <li><a href="contact.html" class="active">Contact</a></li>
-        </ul>
-        <div class="mobile-menu-btn">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-    </nav>
-
-    <!-- Page Header -->
-    <section class="page-header">
-        <div class="container">
-            <h1>Contact Us</h1>
-            <p>(中英文皆可)</p>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact-section">
-        <div class="container">
-            <div class="contact-info">
-                <h2>聯絡資訊 / Contact Information</h2>
-                <p>Whether you have questions about our services, want to book a consultation, or simply want to learn more about how we can support your family, we're here to help. Reach out and let's start a conversation.</p>
-
-                <div class="contact-details">
-                    <div class="contact-item">
-                        <div class="contact-item-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                                <polyline points="22,6 12,13 2,6"></polyline>
-                            </svg>
-                        </div>
-                        <span>info@homewithpei.com</span>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-item-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                                <circle cx="12" cy="10" r="3"></circle>
-                            </svg>
-                        </div>
-                        <span>Bellevue, WA</span>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-item-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <circle cx="12" cy="12" r="10"></circle>
-                                <polyline points="12 6 12 12 16 14"></polyline>
-                            </svg>
-                        </div>
-                        <span>By appointment only</span>
-                    </div>
-                </div>
-
-                <a href="https://docs.google.com/forms/d/e/1FAIpQLSf3iXsRpRAE9rNngCSEGZaNsWlZ-PfiyxAsK4KGzyacqan_Ag/viewform?usp=sf_link" class="btn btn-primary" style="margin-top: 2rem;" target="_blank" rel="noopener">Contact Us</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <a href="index.html" class="footer-logo-link">
-                        <img src="images/logo.jpg" alt="Home & Pei Parenting" class="footer-logo">
-                        <div class="logo-text">
-                            <span class="logo-title">Home & Pei</span>
-                            <span class="logo-subtitle">Parenting</span>
-                        </div>
-                    </a>
-                    <p>Pediatric occupational therapy and parenting education services in the Seattle/Bellevue area. Bilingual services available in English and Chinese.</p>
-                </div>
-                <div class="footer-links">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="services.html">Services</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-links">
-                    <h4>Resources</h4>
-                    <ul>
-                        <li><a href="podcast.html">Podcast</a></li>
-                        <li><a href="faq.html">FAQs</a></li>
-                    </ul>
-                </div>
-                <div class="footer-links">
-                    <h4>Location</h4>
-                    <p class="footer-location">Bellevue, WA<br>In-Home Services Available</p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 Home & Pei Parenting. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+<body class="p-contact a1">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html"><img src="images/logo-256.jpg" width="64" height="64" alt=""><span><b>Home &amp; Pei</b>Parenting</span></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main"><ul><li><a href="everyday.html">Everyday moments</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="parenting.html">Parenting</a></li><li><a href="schools.html">Training &amp; talks</a></li><li><a href="dr-kung.html">Dr. Kung</a></li></ul></nav>
+  <a class="lang" href="zh/contact.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW">中文</a>
+  <a class="btn top-cta" href="contact.html">Free 20-minute call</a>
+</header>
+<main id="main">
+<section class="ph"><div class="wrap ph-in"><div><h1>Book a free 20-minute call</h1><p class="lead">The first call is free and takes 20 minutes. Write in English or Chinese.</p></div><div class="ph-art"><svg class="room-art" viewBox="0 0 180 120" aria-hidden="true" focusable="false"><g fill="none" stroke="#1f448f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M112 112V34a6 6 0 0 1 6-6h34a6 6 0 0 1 6 6v78" fill="#fff"/><circle cx="148" cy="74" r="2.6" fill="#1f448f" stroke="none"/><path d="M122 42h26v20h-26z" fill="#e6eef9"/><g transform="translate(38 84) scale(0.95)" stroke="#f08a24" fill="none" stroke-linecap="round"><circle cy="-50" r="11.5" fill="#f08a24" stroke="none"/><path d="M0-27V2" stroke-width="19"/><path d="M-5-26-15-4M5-26 20-2" stroke-width="7.5"/><path d="M-5 4-8 28M5 4 8 28" stroke-width="8.5"/></g><g transform="translate(78 94) scale(0.64)" stroke="#f9c22e" fill="none" stroke-linecap="round"><circle cy="-50" r="11.5" fill="#f9c22e" stroke="none"/><path d="M0-27V2" stroke-width="19"/><path d="M-5-26-20-18M5-26 14-6" stroke-width="7.5"/><path d="M-5 4-8 28M5 4 8 28" stroke-width="8.5"/></g><path d="M84 72h9v16h-9z" fill="#c8202b" stroke="none"/><path d="M168 112V92M168 100c-9-2-10-9-10-9s9 0 10 9ZM168 96c8-2 9-9 9-9s-8 0-9 9Z" stroke="#7a9a2b"/></g></svg></div></div></section>
+<section class="sec"><div class="wrap two"><div><h2>What the form asks</h2><ul class="ticks"><li>Your name, phone and email</li><li>Your child's age</li><li>The service you are asking about</li><li>A short description of what you need</li></ul><p class="ex"><b>For example</b><br>"My son is 6. Dressing and writing are hard at home. I would like to ask about occupational therapy."</p><p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf3iXsRpRAE9rNngCSEGZaNsWlZ-PfiyxAsK4KGzyacqan_Ag/viewform?usp=sf_link" target="_blank" rel="noopener">Open the form</a></p><p class="fine">Google Forms, opens in a new tab</p><p>Prefer email? <a href="mailto:info@homewithpei.com">info@homewithpei.com</a></p></div>
+<div><h2>Then</h2><ol class="then"><li><b>Hear back in 24 to 48 hours</b><br>We will be in touch to set up your call.</li><li><b>Free 20-minute call</b><br>By phone or video. Share your main concern and ask questions, including about cost. The call is not an evaluation.</li></ol><p class="note">The form is not for emergencies. If someone may be in danger, call 911. In a mental health crisis, call or text 988.</p><p>Service area: Bellevue, Redmond, Kirkland and Renton, Washington. By appointment only. In-home services available.</p></div></div></section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p class="foot-brand">Home &amp; Pei Parenting<br><span lang="zh-Hant-TW">Home陪 親子教育工作室</span></p>
+    <p>Service area: Bellevue, Redmond, Kirkland and Renton, Washington. By appointment only. In-home services available.<br><a href="mailto:info@homewithpei.com">info@homewithpei.com</a></p>
+    <p><a href="everyday.html">Everyday moments</a><a href="how-it-works.html#pay">Payment</a><a href="dr-kung.html#podcast">Podcast</a><a href="contact.html">Start here</a></p>
+    <p class="fine">© 2026 Home &amp; Pei Parenting</p>
+  </div>
+</footer>
+<div class="stickybar"><a class="btn" href="contact.html">Book a free 20-minute call</a></div>
+<script src="site.js"></script>
 </body>
 </html>

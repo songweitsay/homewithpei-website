@@ -1,7 +1,14 @@
 # Dev/working screenshots — not part of the published site
 screenshot*.png
 
+# Private reference docs — must NOT be published to the public site
+migration-plan.html
+
 # OS / editor junk
 .DS_Store
 Thumbs.db
 *.swp
+.gstack/
+
+# Python build cache
+__pycache__/
