@@ -206,7 +206,7 @@ def pg_contact(p):
     steps = ''.join(f'<li><b>{p.t(a)}</b><br>{p.t(b)}</li>' for a, b in STEPS[1:3])
     return head(p, p.t(CTA), p.t(C_LEAD), f'<div class="ph-art">{ART["door"]}</div>') + f'''
 <section class="sec"><div class="wrap two"><div><h2>{p.tx('What the form asks', '表單會詢問')}</h2>{p.ul(C_HAVE, 'ticks')}<p class="ex"><b>{p.tx('For example', '例如')}</b><br>{p.t(C_EX)}</p><p><a class="btn" href="{FORM}" target="_blank" rel="noopener">{p.t(C_OPEN)}</a></p><p class="fine">{p.t(C_NEWTAB)}</p><p>{p.tx('Prefer email?', '想用 Email？')} <a href="mailto:{MAIL}">{MAIL}</a></p></div>
-<div><h2>{p.tx('Then', '接下來')}</h2><ol class="then">{steps}</ol><p class="note">{p.t(C_EMERG)}</p><p>{p.t(PLACE)}</p></div></div></section>'''
+<div><h2>{p.tx('Then', '接下來')}</h2><ol class="then">{steps}</ol><p>{p.t(PLACE)}</p></div></div></section>'''
 
 
 PAGES = {'index': pg_index, 'everyday': pg_everyday, 'how-it-works': pg_how, 'parenting': pg_parenting, 'schools': pg_schools, 'dr-kung': pg_dr, 'contact': pg_contact}
